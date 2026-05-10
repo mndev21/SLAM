@@ -1,0 +1,7 @@
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/pangolin_viewer.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/edit_cache.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/rebuild_cache.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/list_install_components.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/install.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/install/local.dir
+/home/miqo/Documents/sla,/pangolin_viewer/build/CMakeFiles/install/strip.dir

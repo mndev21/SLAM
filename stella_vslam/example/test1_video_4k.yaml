@@ -1,0 +1,53 @@
+# Approximate perspective camera config for /home/miqo/Videos/test1.mp4.
+# OpenCV's C++ FFMPEG backend decodes this file as 2160x3840 portrait
+# after applying the video's orientation metadata.
+
+Camera:
+  name: "test1.mp4 monocular 2160x3840"
+  setup: "monocular"
+  model: "perspective"
+
+  fx: 2160.0
+  fy: 2160.0
+  cx: 1080.0
+  cy: 1920.0
+
+  k1: 0.0
+  k2: 0.0
+  p1: 0.0
+  p2: 0.0
+  k3: 0.0
+
+  fps: 30.0
+  cols: 2160
+  rows: 3840
+
+  color_order: "RGB"
+
+Preprocessing:
+  min_size: 800
+
+Feature:
+  name: "ORB feature extraction for test1.mp4"
+  scale_factor: 1.2
+  num_levels: 8
+  ini_fast_threshold: 12
+  min_fast_threshold: 5
+
+Mapping:
+  baseline_dist_thr_ratio: 0.02
+  redundant_obs_ratio_thr: 0.9
+  num_covisibilities_for_landmark_generation: 20
+  num_covisibilities_for_landmark_fusion: 20
+
+PangolinViewer:
+  keyframe_size: 0.05
+  keyframe_line_width: 1
+  graph_line_width: 1
+  point_size: 2
+  camera_size: 0.08
+  camera_line_width: 3
+  viewpoint_x: 0
+  viewpoint_y: -0.9
+  viewpoint_z: -1.9
+  viewpoint_f: 400
